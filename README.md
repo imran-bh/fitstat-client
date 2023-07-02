@@ -1,0 +1,3 @@
+# fitstat-client
+
+Project repository.
